@@ -1,0 +1,19 @@
+{
+  "name": "English Special - منصة التوجيهي",
+  "short_name": "English Special",
+  "description": "منصة English Special التعليمية لطلاب التوجيهي الأردني جيل 2009 - مؤسسة القوة - بإشراف الأستاذ حسان الحسن",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1f3a",
+  "theme_color": "#0b1f3a",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b1f3a" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <title>English Special | مؤسسة القوة – بإشراف الأستاذ حسان الحسن</title>
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/icon.svg" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <!-- Header / Topbar (Official Identity) -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-group">
+        <div class="brand-logo">ES</div>
+        <div class="brand-text">
+          <h1>English Special</h1>
+          <div class="identity-sub">مؤسسة القوة • بإشراف الأستاذ حسان الحسن • التوجيهي الأردني جيل 2009</div>
+        </div>
+      </div>
+      <nav class="nav-actions" id="main-nav">
+        <button class="nav-btn" data-view="home">الرئيسية</button>
+        <button class="nav-btn" data-view="results" id="nav-results" style="display:none">نتائجي وسجلي</button>
+        <button class="nav-btn" data-view="admin">لوحة المشرف</button>
+        <button class="nav-btn" id="install-pwa-btn" style="display:none">تثبيت التطبيق</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main View Outlet -->
+  <main class="container" id="app-root">
+    <div class="card" style="text-align:center; padding:40px;">جارٍ تحميل منصة English Special...</div>
+  </main>
+
+  <!-- Footer (Official Identity on all pages) -->
+  <footer class="site-footer">
+    <div><strong>English Special</strong> | <strong>مؤسسة القوة</strong> | <strong>بإشراف الأستاذ حسان الحسن</strong></div>
+    <div style="font-size:0.85rem; margin-top:6px; color:#94a3b8;">منصة طلاب التوجيهي الأردني – جيل 2009 • جميع الحقوق محفوظة</div>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>

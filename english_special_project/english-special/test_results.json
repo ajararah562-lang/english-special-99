@@ -1,0 +1,147 @@
+[
+  {
+    "name": "T1: Index HTML loads & contains Official Identity",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "T2: No admin password leaked in public HTML/JS",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "T3: PWA manifest & service worker available",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "T4: Curriculum API returns 200",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "T5: Unit 5 strictly in Semester 1, Units 6-10 in Semester 2",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "T6: Active question count excludes unapproved duplicates",
+    "passed": true,
+    "detail": "active=1185"
+  },
+  {
+    "name": "T7: Student 1 registration",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "T8: Student persistence via device_token",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "T9: Unit 1 Grammar practice isolated to Unit 1",
+    "passed": true,
+    "detail": "count=163"
+  },
+  {
+    "name": "T10: Unit 2 Grammar practice isolated to Unit 2",
+    "passed": true,
+    "detail": "count=157"
+  },
+  {
+    "name": "T11: Unit 1 Reading questions include fixed multi-line excerpt",
+    "passed": true,
+    "detail": "count=72"
+  },
+  {
+    "name": "T12: Practice check returns feedback & explanation",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "T13: Practice finish grades and saves",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "T14: Student privacy enforced (403 on other student's attempt)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "T15: Account recovery with recovery_code succeeds",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "T16: Unit 1 Easy Exam draws 25 unique questions from Unit 1 only",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "T17: Exam questions hide correct_option before submission",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "T18: Exam server-side grading & submission",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "T19: Writing Exam draws 25 questions",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "T20: Semester 1 Exam draws strictly from Units 1-5",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "T21: Literature Exam starts with literature items",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "T22: Expired exam auto-submits on server",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "T23: Admin login with initial password & must_change_password=True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "T24: Admin forced password change succeeds",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "T25: Admin add question increments live counter",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "T26: Admin delete question decrements live counter",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "T27: Admin disables Unit 2",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "T28: Disabled unit blocked on server (403 Coming Soon)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "T29: Admin can add Unit 11+",
+    "passed": true,
+    "detail": ""
+  }
+]
